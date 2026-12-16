@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/01 Dal/">
+    <Project Path="DalBllSample.Dal/DalBllSample.Dal.csproj" />
+  </Folder>
+  <Folder Name="/02 Bll/">
+    <Project Path="DalBllSample.Bll/DalBllSample.Bll.csproj" />
+  </Folder>
+  <Folder Name="/03 Apps/">
+    <Project Path="DalBllSample.Api/DalBllSample.Api.csproj" Id="491cca88-a514-47ee-81c6-00537510bbbc" />
+    <Project Path="DalBllSample/DalBllSample.csproj" />
+  </Folder>
+  <Folder Name="/99 Tools/">
+    <Project Path="../Common/Tools.Database/Tools.Database.csproj" />
+    <Project Path="../Common/Tools.Patterns/Tools.Patterns.csproj" />
+  </Folder>
+</Solution>

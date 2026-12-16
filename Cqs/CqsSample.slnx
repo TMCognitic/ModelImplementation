@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../Common/Tools.Database/Tools.Database.csproj" />
+  <Project Path="../Common/Tools.Patterns/Tools.Patterns.csproj" />
+  <Project Path="CqsSample.Api/CqsSample.Api.csproj" Id="79c97c74-f459-4a5e-a609-ab6b2b055e8f" />
+  <Project Path="CqsSample.Domain/CqsSample.Domain.csproj" />
+  <Project Path="CqsSample/CqsSample.csproj" />
+  <Project Path="Tools.Patterns.Cqs/Tools.Patterns.Cqs.csproj" />
+</Solution>
